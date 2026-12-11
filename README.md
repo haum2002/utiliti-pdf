@@ -33,7 +33,7 @@ Tidak semua alat atau ciri semestinya berfungsi dalam setiap persekitaran luar t
 
 GitHub Pages menggunakan **GitHub Actions**. Apabila prerelease atau release diterbitkan, workflow `Deploy release HTML to GitHub Pages` memuat turun aset HTML release, menerbitkannya sebagai `index.html`, dan mengemas kini laman utama.
 
-Untuk penerbitan automatik, sertakan **tepat satu** aset HTML dengan nama yang bermula `Alat.PDF.Luar.Talian` dan berakhir `.html` pada setiap release. Semak status deployment di tab **Actions**. Workflow juga boleh dijalankan secara manual dengan tag release sedia ada melalui input `release_tag`.
+Untuk penerbitan automatik, sertakan **tepat satu** aset HTML dengan nama yang bermula `Alat.PDF.Luar.Talian` dan berakhir `.html` pada setiap release. Semak status deployment di tab **Actions**.
 
 Penerbitan ke GitHub Pages tidak menulis semula `index.html` dalam branch `main`; ia mengemas kini laman web yang diterbitkan.
 
