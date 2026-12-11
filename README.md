@@ -8,7 +8,7 @@ Koleksi alat PDF dan utiliti web yang direka untuk dibuka terus dalam pelayar ta
 
 [🇲🇾 Bahasa Melayu](README.md) · [🇬🇧 English](README.en.md) · [🇮🇩 Bahasa Indonesia](README.id.md) · [🇨🇳 中文](README.zh.md) · [🇸🇦 العربية](README.ar.md)
 
-🌐 **Laman web:** https://haum2002.github.io/utiliti-pdf/
+🌐 **Laman web:** https://haum2002.github.io/utility-pdf/
 
 ## Tentang projek
 
